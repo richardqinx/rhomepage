@@ -2,18 +2,22 @@
   <article lang="{{ default "en" .Params.lang }}">
     <header class="document-header">
       <h1>{{ .Title }}</h1>
-      {{- with .Params.repository }}
-        <p class="project-repository"><a href="{{ . }}">Repository</a></p>
+      {{- $hasLinks := or .Params.docs .Params.repository (gt (len .RegularPages) 0) }}
+      {{- if $hasLinks }}
+        <nav class="project-links" aria-label="Project links">
+          {{- with .Params.docs }}
+            <a href="{{ . }}">Documents</a>
+          {{- end }}
+          {{- with .Params.repository }}
+            <a href="{{ . }}">Repository</a>
+          {{- end }}
+          {{- range .RegularPages.ByWeight }}
+            <a href="{{ .RelPermalink }}" lang="{{ .Params.lang }}">{{ .LinkTitle }}</a>
+          {{- end }}
+        </nav>
       {{- end }}
       {{ partial "document-view.html" . }}
     </header>
-    {{- with .RegularPages.ByWeight }}
-      <ul class="document-list project-documents">
-        {{- range . }}
-          <li><a href="{{ .RelPermalink }}" lang="{{ .Params.lang }}">{{ .LinkTitle }}</a></li>
-        {{- end }}
-      </ul>
-    {{- end }}
     {{ .Content }}
     {{- with .Sections.ByWeight }}
       <section aria-labelledby="projects-list-title">

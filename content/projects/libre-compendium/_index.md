@@ -3,6 +3,7 @@ title: "libre-compendium"
 lang: en
 url: "/projects/libre-compendium/"
 description: "Free STEM lecture notes, problem sets, and articles in Chinese (GFDL-1.3+ / CC BY-SA 4.0)"
+docs: "/projects/libre-compendium/docs/"
 repository: "https://git.richardqin.org/libre-compendium/"
 weight: 60
 ---
@@ -29,6 +30,12 @@ See `CONTRIBUTING` for guidelines on how to contribute.
 ## 中文说明
 
 libre-compendium 是一个自由分发的中文 STEM 课程讲义、习题集与技术笔记集合，并在 `common/` 下提供全项目共享的 LaTeX 文档类、宏包与构建脚本。
+
+### 在线阅读与下载
+
+所有已构建的课程讲义、习题集与专题文章均收录于文档目录页：
+
+- [浏览全部讲义与习题集（HTML / PDF）](/projects/libre-compendium/docs/)
 
 ### 版权与许可
 

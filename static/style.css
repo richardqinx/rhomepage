@@ -119,6 +119,7 @@ a:focus-visible {
 
 .site-identity,
 .site-nav,
+.project-links,
 .site-footer,
 .document-meta,
 .document-view,
@@ -174,6 +175,14 @@ a:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem 1.15rem;
+  line-height: 1.5;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.15rem;
+  margin: 0 0 1rem;
   line-height: 1.5;
 }
 
