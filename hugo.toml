@@ -17,7 +17,7 @@ enableRobotsTXT = false
   gitBase = "https://git.richardqin.org/rhomepage/tree"
   contentLicense = "CC BY-SA 4.0"
   recentLimit = 10
-  announcementLimit = 3
+  announcementLimit = 5
 
 [frontmatter]
   date = ["created"]
